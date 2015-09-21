@@ -22,5 +22,12 @@ Once you have selected files, a ticket is created and dbGaP generates a command 
 
 # Download data
 
+Due to authorized access, it is simpler, faster and recommended to download files with Aspera Connect (client), freely available at http://downloads.asperasoft.com/en/downloads/8
+
+Download and install last version of client Aspera Connect.
+
+Aspera Connect is mainly a browser plugin, but it is simpler to use the command line tool "ascp" that should have been installed with Aspera Connect in $HOME/.aspera/connect/ on Linux.
+
+Download your data following the command line provided with your ticket. Just replace %ASPERA_CONNECT_DIR% by $HOME/.aspera/connect/
 
 # Decrypt data
