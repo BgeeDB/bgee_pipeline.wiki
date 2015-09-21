@@ -1,1 +1,1 @@
-[GTEX_data GTEX_data howto]
+[GTEX_data howto](https://gitlab.isb-sib.ch/Bgee/bgee_pipeline/wikis/GTEX_data)
