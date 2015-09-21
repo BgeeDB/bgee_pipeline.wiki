@@ -54,4 +54,7 @@ You can now decrypt files with the "vdb-decrypt" command.
 But remember that **The SRA Toolkit will only decrypt and download project files when executed from within the project's workspace directory**.
 
 
+Additional info and FAQ can be found at http://www.ncbi.nlm.nih.gov/books/NBK36439/#Download.download_using_prefetch_command
+
+
 SRA toolkit is also available on Vital-IT. Configuration has to be done for each user independently.
