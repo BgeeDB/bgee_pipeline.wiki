@@ -31,3 +31,27 @@ Aspera Connect is mainly a browser plugin, but it is simpler to use the command 
 Download your data following the command line provided with your ticket. Just replace %ASPERA_CONNECT_DIR% by $HOME/.aspera/connect/
 
 # Decrypt data
+Once downloaded, GTEX data may be encrypted!
+
+To use encrypted data, or decrypt them, you need the NCBI SRA toolkit, freely available at http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software as binary.
+
+
+In order to use this toolkit, you have to configure it the right way and it does NOT work!
+
+First create a "vdb-passwd" file containing your dbGaP password in $HOME/.ncbi/
+
+Then, ask the dbGaP PI to provide the project repository key to you. Should be a file like "prj_8976.ngc", where the integer part is your dbGaP project id.
+Put it in $HOME/.ncbi/
+
+See http://www.ncbi.nlm.nih.gov/Traces/sra/?view=toolkit_doc&f=dbgap_use
+
+Import the project repository key with the SRA toolkit program "vdb-config -i"
+
+You may then change your project local repository because SRA files may be very large.
+
+
+You can now decrypt files with the "vdb-decrypt" command.
+But remember that **The SRA Toolkit will only decrypt and download project files when executed from within the project's workspace directory**.
+
+
+SRA toolkit is also available on Vital-IT. Configuration has to be done for each user independently.
