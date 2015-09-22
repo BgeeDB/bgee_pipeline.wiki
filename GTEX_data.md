@@ -1,3 +1,6 @@
+Main NCBI documentation: http://www.ncbi.nlm.nih.gov/books/NBK36439/#Download.download_using_prefetch_command
+
+
 # How to connect
 GTEX data are hosted at NCBI, in dbGaP.
 
