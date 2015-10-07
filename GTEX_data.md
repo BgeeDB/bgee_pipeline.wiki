@@ -54,7 +54,8 @@ You may then change your project local repository because SRA files may be very 
 
 
 You can now decrypt files with the "vdb-decrypt" command.
-But remember that **The SRA Toolkit will only decrypt and download project files when executed from within the project's workspace directory**.
+But remember that **The SRA Toolkit will only decrypt and download project files when executed from within the project's workspace directory AND using the fullpath to the "vdb-decrypt" command**.
+E.g. /opt/mine/bin/_Bioinfo/decryption.2.5.2-centos_linux64/bin/vdb-decrypt dbgap_download_folder/
 
 
 Additional info and FAQ can be found at http://www.ncbi.nlm.nih.gov/books/NBK36439/#Download.download_using_prefetch_command
