@@ -39,7 +39,7 @@ Once downloaded, GTEX data may be encrypted!
 To use encrypted data, or decrypt them, you need the NCBI SRA toolkit, freely available at http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software as binary.
 
 
-In order to use this toolkit, you have to configure it the right way and it does NOT work!
+In order to use this toolkit, you have to configure it the right way or it will NOT work!
 
 First create a "vdb-passwd" file containing your dbGaP password in $HOME/.ncbi/
 
