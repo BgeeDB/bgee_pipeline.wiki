@@ -62,4 +62,4 @@ E.g. _/opt/mine/bin/_Bioinfo/decryption.2.5.2-centos_linux64/bin/vdb-decrypt dbg
 Additional info and FAQ can be found at http://www.ncbi.nlm.nih.gov/books/NBK36439/#Download.download_using_prefetch_command
 
 
-SRA toolkit is also available on Vital-IT. Configuration has to be done for each user independently.
+SRA toolkit is also available on the cluster. Configuration has to be done for each user independently.
